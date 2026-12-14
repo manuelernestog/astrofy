@@ -26,7 +26,7 @@ Tecnologías que usé en mi tiempo como desarrollador en Fx:
 
 ### TennisTV
 
-Trabajé en este proyecto como líder del equipo de desarrollo de Lightning.js. En él, desarrollamos una aplicación para 3 tipos de dispositivos distintos (Xbox One, Lg TV y Samsung TV). 
+Lideré a un equipo de 4 ingenieros en este proyecto. En él, desarrollamos una aplicación de Lightning.js para Xbox One, LG TV, Samsung TV y 2 decodificadores.
 
 Algunas de mis tareas principales fueron:
 - Desarrollar una página de búsqueda para todo el contenido de la app
@@ -50,3 +50,5 @@ Durante mi tiempo como desarrollador en Fx también creé algunos cursos y talle
 - Taller: Introducción a Lightning.js
 - Curso: Lightning.js intermedio
 - Curso: Dominando TypeScript
+
+En conjunto, incluyen más de 5 horas de contenido en video y se han usado para capacitar a más de 50 desarrolladores, lo que redujo el tiempo de incorporación de 3 semanas a 1.

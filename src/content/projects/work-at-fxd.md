@@ -26,7 +26,7 @@ Some of the technologies I used at Fx:
 
 ### TennisTV
 
-I worked on this project as the leader of the Lightning.js development team. In it, we developed an app for 3 different devices: Xbox One, Lg TV and Samsung TV. 
+I led a team of 4 engineers on this project. In it, we developed a Lightning.js app for Xbox One, LG TV, Samsung TV, and 2 set-top boxes.
 
 
 Some of my main tasks were:
@@ -51,3 +51,5 @@ During my time as a developer at Fx I also created some educational courses and 
 - Workshop: Introduction to Lightning.js
 - Course: Intermediate Lightning.js
 - Course: Mastering TypeScript
+
+Together, they include over 5 hours of video content and have been used to train more than 50 developers, reducing onboarding time from 3 weeks to 1.
