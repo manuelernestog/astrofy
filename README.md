@@ -1,4 +1,4 @@
-# Roberto Ruiz's Portfolio
+# Roberto Reyes's Portfolio
 
 ![Axolodev's Portfolio and Website](public/social_img.webp)
 

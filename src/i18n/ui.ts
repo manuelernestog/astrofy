@@ -10,12 +10,12 @@ export const defaultLang = "en";
 export const ui = {
   en: {
     "my-projects": "My Projects",
-    header: "Roberto Ruiz's Portfolio",
+    header: "Roberto Reyes's Portfolio",
     featured: "Featured Projects",
-    "site.title": "Roberto Ruiz | Frontend Developer, Mentor & UX Researcher",
+    "site.title": "Roberto Reyes | Frontend Developer, Mentor & UX Researcher",
     "site.description": `I'm a Frontend Engineer who loves teaching other people about Frontend development. I'm currently doing a masters degree in Human-Computer Interaction in Germany.`,
     "toggle-sidebar": "Toggle Sidebar",
-    "profile-photo-alt": "A photo of Roberto Ruiz",
+    "profile-photo-alt": "A photo of Roberto Reyes",
     linkedin: "My LinkedIn Profile",
     github: "My GitHub Profile",
     "ko-fi": "Support me on Ko-fi",
@@ -23,13 +23,13 @@ export const ui = {
   },
   es: {
     "my-projects": "Mis Proyectos",
-    header: "Portafolio de Roberto Ruiz",
+    header: "Portafolio de Roberto Reyes",
     featured: "Proyectos Destacados",
     "site.title":
-      "Roberto Ruiz | Desarrollador Frontend, Mentor e Investigador UX",
+      "Roberto Reyes | Desarrollador Frontend, Mentor e Investigador UX",
     "site.description": `Soy un Ingeniero de Frontend que ama enseñar a otras personas sobre desarrollo Frontend. Actualmente estoy haciendo una maestría en Interacción Humano-Computadora en Alemania.`,
     "toggle-sidebar": "Alternar barra lateral",
-    "profile-photo-alt": "Una foto de Roberto Ruiz",
+    "profile-photo-alt": "Una foto de Roberto Reyes",
     linkedin: "Mi perfil de LinkedIn",
     github: "Mi perfil de GitHub",
     "ko-fi": "Apóyame en Ko-fi",
