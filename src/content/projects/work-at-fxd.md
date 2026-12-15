@@ -4,8 +4,6 @@ slug: "my-work-at-fx-digital"
 description: "Highlights and achievements from my experience working at Fx Digital"
 pubDate: "Oct 15 2023"
 heroImage: "./assets/fxd/thumbnail.png"
-badge: "Featured"
-featured: true
 tags: ["SmartTV", "Lightning.js", "TypeScript", "React Native", "Jest"]
 ---
 
